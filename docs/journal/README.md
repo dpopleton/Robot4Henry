@@ -6,6 +6,7 @@ One file per ISO week (`YYYY-Www.md`): what got built â€” code *and* physical â€
 
 | Week | Summary |
 |---|---|
+| [2026-W51](2026-W51.md) | The speakers are boxed, stuffed and fitted in the head, and they sound great; the crown is half designed from Henry's picture. The new priority is the whole Qbot working together, in the virtual robot first and then on the real head. |
 | [2026-W48](2026-W48.md) | A Waveshare USB sound card replaced the soundbar board, so the knob-turning trick is gone; speaker boxes printed, the antenna printed, Henry sketched the crown, and the memory tidy-up (R-110) is done. |
 | [2026-W47](2026-W47.md) | The mouth is in the head and working, the second face part in for good; the eyes joined the mouth in the virtual robot, and the back door got its hinge pin. |
 | [2026-W46](2026-W46.md) | The eyes are soldered and bolted into the head, the first face part in for good; the mouth's panel is printed, and Henry wants the mouth just as it is. |

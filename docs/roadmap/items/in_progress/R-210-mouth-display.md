@@ -8,7 +8,7 @@ kind: both
 depends_on: []
 decisions: [D-008, D-009, D-012, D-017, D-023, D-024, D-027]
 cost_gbp: 5
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 ## Goal
 A 2" display (already bought) showing white lines on black: a flat line
@@ -71,3 +71,4 @@ The mouth shows a flat line when Qbot is quiet and moves while he talks, mounted
 - 2026-11-18: Dan installed the mouth: rewired onto the head's Pico, flashed, mounted in the front frame and tested; all looks good. Bracket drawing and model added to `anatomy/mouth/`. Left: volume knob emulation (R-306) and lip-sync tuning on the robot.
 - 2026-11-23: volume knob emulation on hold; a Waveshare USB sound card is being tried instead of the R30 board (R-306).
 - 2026-11-26: weekly review: volume knob emulation dropped (D-027). Only the lip-sync offset is left, tuned once Qbot speaks through the head (R-307).
+- 2026-12-18: Phase 2 grill: mouth sync stays open. The full test on the laptop (D-028) will show whether a tuned offset is needed or S1/S0 at playback start and end is enough.

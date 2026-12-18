@@ -33,3 +33,5 @@ One short record per non-obvious choice: context, decision, alternatives, conseq
 | [D-025](D-025-camera-off-means-unpowered.md) | The camera's video LED runs off the camera's own 5V, so "camera off" means the camera has no power | accepted | 2026-11-06 | `organs/vision` |
 | [D-026](D-026-eyes-get-separate-wires-not-splices.md) | Each eye gets its own Pico pins, including a second SPI bus, so only VCC is shared | accepted | 2026-11-11 | `organs/eyes` |
 | [D-027](D-027-waveshare-usb-sound-card-replaces-the-soundbar-board.md) | A Waveshare USB sound card drives the speakers instead of the soundbar's board; the laptop sets the volume | accepted | 2026-11-26 | `head` |
+| [D-028](D-028-virtual-robot-first-then-the-real-head.md) | The whole Qbot is built working in the virtual robot first, then on the real head | accepted | 2026-12-18 | `virtual_robot` |
+| [D-029](D-029-full-transcripts-are-the-gate-for-henry-s-first-chat.md) | A readable transcript of every session is the only safety gate before Henry's first chat | accepted | 2026-12-18 | `brain` |

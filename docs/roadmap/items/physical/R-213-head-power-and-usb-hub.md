@@ -8,7 +8,7 @@ kind: physical
 depends_on: [R-212]
 decisions: [D-009, D-013, D-017, D-018, D-027]
 cost_gbp: 0
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 ## Goal
 A powered USB hub inside the head that every Pico, the USB sound card and
@@ -38,6 +38,7 @@ cable bundle (D-013).
 - [x] Pick a **7-port** powered hub (eyes, mouth, lights and crown Picos, sound card, camera, one spare) with a **36 W+ adapter**, ideally with per-port power switching (`uhubctl`) so the camera can be cut off (D-025), and either USB 3 ports (0.9 A) or a charging port that also carries data, for the sound board
 - [ ] The Waveshare sound card (D-027) takes data and power from one port; measure its draw at full volume and only add a separate 5V feed if it browns out or hums. The 18 LEDs run from the lights Pico's VBUS pin with a hard firmware cap (~300 mA, D-018). No cut-up cables
 - [ ] Hard-wire the Picos' USB into the hub (no plug-in leads) once it all works
+- [ ] Design and print a bolted mount for the hub along the right-hand side of the head (decided 2026-12-18)
 - [ ] Mount the hub and power distribution inside, reachable through the back door
 - [ ] Configure every organ's port by its Pico's serial number (R-215)
 - [ ] Route both leads out through the bottom panel's cable exit
@@ -64,3 +65,4 @@ one USB and one power lead leave the head.
 - 2026-11-20: weekly review: Dan is buying the hub next week, with the crown parts (R-301).
 - 2026-11-24: the hub is bought and works. Where it mounts waits on the speaker boxes (R-306).
 - 2026-11-26: weekly review: the hub cost £25. The sound card is now the Waveshare (D-027), which draws less than the R30 board.
+- 2026-12-18: weekly review: the hub fits along the right-hand side of the head; it needs a bolted mount designing.

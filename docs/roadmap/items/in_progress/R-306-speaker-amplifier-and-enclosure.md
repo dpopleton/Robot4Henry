@@ -8,7 +8,7 @@ kind: both
 depends_on: [R-212, R-213]
 decisions: [D-013, D-017, D-027]
 cost_gbp: 3
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 ## Goal
 Two speakers salvaged from a broken soundbar (**5.5 cm, 4 Ω, 5 W**), each in
@@ -41,16 +41,16 @@ It also has Bluetooth. Kept in the parts box.
 ## Tasks
 ### Speakers and boxes
 - [x] Speakers and amp board salvaged and tested working (soundbar enclosure discarded)
-- [ ] Measure the cone and surround diameter; the front opening must clear the surround
+- [x] ~~Measure the cone and surround diameter~~ moot: the speakers fit; the front opening must clear the surround
 - [x] Onshape: speaker panel with the 5 cm opening bevelled/flared at the back to take the 5.5 cm frame, through the 1.5 cm-thick face; nothing sticks out (printing 2026-11-26)
 - [x] ~~Trial a ~100–120 ml box against ~250 ml~~ dropped 2026-11-26: it's only for a voice, so straight to the ~5 × 5 × 7 cm box
 - [x] Design and print a sealed box per speaker (~5 × 5 × 7 cm outside, ~110–130 ml inside): both printed 2026-11-26
-- [ ] Fit the speakers into the boxes: solid 2–3 mm walls, seams and wire hole sealed with hot glue
-- [ ] Closed-cell foam gasket between the speaker rim/box and the plate; mount the boxes on rubber/foam washers: rubber on both sides of each mounting tab (the head side has heat inserts), bolt not touching the tab's hole (oversized hole or sleeved grommet); snug, with the rubber only slightly squashed
-- [ ] Fill each box loosely (half to two-thirds) with fluffed-up yarn (cut short, untwisted; wool best), kept off the back of the cone
-- [ ] Aluminium skin: parallel slots over each speaker, roughly a third to a half open over the cone, speaker cloth/mesh behind, and the aluminium fixed firmly around the speakers so it doesn't buzz (with R-402)
-- [ ] Speakers each on their own +/− pair (never a speaker − to ground), both the same way round
-- [ ] Check the shell doesn't buzz at full volume
+- [x] Fit the speakers into the boxes: solid 2–3 mm walls, seams and wire hole sealed with hot glue
+- [x] Closed-cell foam gasket between the speaker rim/box and the plate; mount the boxes on rubber/foam washers: rubber on both sides of each mounting tab (the head side has heat inserts), bolt not touching the tab's hole (oversized hole or sleeved grommet); snug, with the rubber only slightly squashed
+- [x] Fill each box loosely (half to two-thirds) with fluffed-up yarn (cut short, untwisted; wool best), kept off the back of the cone
+- [ ] Aluminium skin: parallel slots over each speaker, roughly a third to a half open over the cone, speaker cloth/mesh behind, and the aluminium fixed firmly around the speakers so it doesn't buzz (with R-216)
+- [x] Speakers each on their own +/− pair (never a speaker − to ground), both the same way round
+- [x] Check the shell doesn't buzz at full volume
 
 ### Waveshare USB TO AUDIO (bought 2026-11-23, chosen 2026-11-26: D-027)
 - [x] Check whether it drives one speaker or two, and whether the speakers' plug fits
@@ -91,3 +91,5 @@ shell.
 - 2026-11-26: box mounts: rubber on both sides of each tab and the bolt clear of the hole, so the bolts into the heat inserts don't make a hard path to the head (crown side: R-302).
 - 2026-11-26: weekly review: both boxes printed (speakers not in yet); speaker panels printing. The Waveshare has no trim screw. Dan is happy with it, so it replaces the R30 board (D-027); the encoder emulation is dropped. The hardware volume ceiling is still to settle: measure full volume, then a resistor per speaker if needed. R-210 no longer a dependency.
 - 2026-11-26: Dan: no hardware ceiling for now; avoid bugs in the software clamp. The resistor per speaker is a fix to reach for only if it comes up.
+- 2026-12-18: weekly review: both speakers are in their boxes, stuffed with yarn, gasketed, on rubber washers both sides of each tab, each on its own +/− pair, and fitted in the head with their panels. No buzz at full volume; Dan: "they work wonderfully". The cone measurement is moot now. Left: the skin slots (R-402), the software volume and device pinning (R-307), and measuring the power draw (R-213).
+- 2026-12-18: weekly review: the skin's speaker slots are now part of R-216 (Phase 2).

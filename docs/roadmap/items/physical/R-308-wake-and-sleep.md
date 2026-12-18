@@ -8,7 +8,7 @@ kind: both
 depends_on: []
 decisions: [D-016, D-012, D-015]
 cost_gbp: 2
-updated: 2026-10-22
+updated: 2026-12-18
 ---
 ## Goal
 The big button on top of the head wakes Qbot (D-015). "Goodnight" or a silence timeout puts it to sleep; the button never does (D-016). Asleep = mics and cameras off.
@@ -35,3 +35,4 @@ Pressing the button wakes Qbot and it listens; saying "goodnight" or going quiet
 - 2026-10-14: Phase 3 grill: the crown Pico reads the button (D-014).
 - 2026-10-22: the big button on top is the wake button, read by the lights Pico (D-015, supersedes D-014). No hidden button in the crown.
 - 2026-10-22: no sleep button: the button only wakes (a press while awake is a pat); sleep is "goodnight" or the timeout; on/off switch on the body (D-016).
+- 2026-12-18: weekly review: Dan is designing the wake button alongside the crown (R-302) and the antenna mount (R-211), before the top plate (R-212).

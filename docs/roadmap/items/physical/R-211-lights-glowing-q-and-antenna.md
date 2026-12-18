@@ -8,7 +8,7 @@ kind: both
 depends_on: []
 decisions: [D-007, D-008, D-009, D-012, D-015, D-018]
 cost_gbp: 3
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 ## Goal
 Multi-colour light for the Q on the forehead, the inside of the head
@@ -51,3 +51,4 @@ the head, with the recording/video LEDs still clearly readable.
 - 2026-10-22: LED choice: a mix for now — WS2812B for the Q, a plain RGB LED for the antenna (for the PWM/transistor learning). Extra LEDs bought in case Henry wants more lights; may go all-WS2812B once started.
 - 2026-10-28: the soundbar's two U-shaped LED boards replace the loose WS2812Bs: one behind the Q, one lighting the inside of the head through the clear back, chained on one connector (connectors already in hand). Still powered from VBUS, with a hard brightness cap for all 18 LEDs (D-018). The 2026-10-14 "head supply" note is superseded.
 - 2026-11-26: weekly review: the antenna is printed and Henry approved it. Left: the interior adaptor that fixes it in the head.
+- 2026-12-18: weekly review: the antenna's mount is being designed alongside the crown (R-302) and the wake button (R-308), before the top plate (R-212). Phase 2 grill: the Q, glow and antenna are all part of Phase 2's done.

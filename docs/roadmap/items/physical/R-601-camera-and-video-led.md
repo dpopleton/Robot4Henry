@@ -8,7 +8,7 @@ kind: both
 depends_on: [R-213]
 decisions: [D-007, D-016, D-012, D-025]
 cost_gbp: null
-updated: 2026-11-06
+updated: 2026-12-18
 ---
 ## Goal
 A camera at the top of the front face, above the Q, with a video indicator LED driven by the camera hardware.
@@ -39,3 +39,4 @@ The camera streams to the brain computer, and the video LED is lit exactly while
 - 2026-10-14: camera type still undecided.
 - 2026-10-22: head electronics review: the camera is still planned for the head; video LED sits on the face opposite the recording LED.
 - 2026-11-06: Phase 6 grill: moved to Phase 4 so the camera goes into the head before the skin (Dan is fine opening the head earlier). The insert hole is 2.5 × 10 cm above the Q. The LED is on the camera's 5V, and off = unpowered (D-025). Try it on the current laptop before any upgrade (R-902).
+- 2026-12-18: the skin now goes on in Phase 2 (R-216), before the camera. The camera still goes in here in Phase 4; if that means redoing the skin, Dan is fine with that.

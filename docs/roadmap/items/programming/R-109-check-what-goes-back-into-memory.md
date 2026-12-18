@@ -8,7 +8,7 @@ kind: code
 depends_on: []
 decisions: []
 cost_gbp: null
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 ## Goal
 Long-term memories and key facts are checked before they are stored, so one
@@ -31,3 +31,4 @@ An unsuitable line in a conversation never comes back as a stored memory.
 ## Log
 - 2026-10-13: created from an outside code review.
 - 2026-11-26: Phase 1 grill: now a Phase 1 safety need: memories are checked before they're stored.
+- 2026-12-18: weekly review: no longer a gate before Henry's first chat (D-029); still part of Phase 1's done. The transcripts (R-901) will show if bad things are being remembered.

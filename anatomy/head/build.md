@@ -123,6 +123,17 @@ capture from the webcam gave I/O errors).
   too loud, a resistor in series with each speaker fixes it (D-027, R-306).
 - Chosen over the R30 board on 2026-11-26 (D-027).
 
+## Speakers fitted (2026-W49–W51)
+- Both speakers are in their printed boxes (~5 × 5 × 7 cm), stuffed loosely
+  with fluffed-up yarn, with a foam gasket at the rim, and fitted behind the
+  bottom-corner openings with their printed speaker panels.
+- The boxes are mounted on M3 rubber washers, with rubber on both sides of
+  each tab and the bolt clear of the hole.
+- Each speaker is on its own +/− pair from the Waveshare.
+- No buzzing from the shell at full volume. They sound great (R-306).
+- The hub (R-213) fits along the right-hand side; it needs a bolted mount
+  designing.
+
 ## Design notes
 - **Vibration isolation:** the speaker boxes and the crown both sit on rubber
   grommets or washers, so the speakers don't shake the frame and Qbot's own

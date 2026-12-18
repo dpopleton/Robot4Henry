@@ -23,8 +23,8 @@ Status: 🔨 in-progress · ⏭️ next · ⛔ blocked · 📋 planned · 💡 i
 | Phase | Done | Total | Est. remaining spend |
 |---|---|---|---|
 | 1 · Brain | 6 | 15 | — |
-| 2 · Face | 3 | 15 | £16 |
-| 3 · Hearing and voice | 1 | 16 | £5 |
+| 2 · Face | 3 | 17 | £16 |
+| 3 · Hearing and voice | 1 | 15 | £5 |
 | 4 · Head finish | 0 | 2 | £5 |
 | 5 · Body | 0 | 5 | £150 |
 | 6 · Vision | 0 | 2 | — |
@@ -60,7 +60,7 @@ Status: 🔨 in-progress · ⏭️ next · ⛔ blocked · 📋 planned · 💡 i
 | ✅ | [R-203](items/done/R-203-eye-expression-for-every-mood-at-three-intensiti.md) Eye expression for every mood at three intensities | code | `organs/eyes` | — | — |
 | 💡 | [R-204](items/planning/R-204-henry-draws-the-placeholder-moods.md) Henry draws the placeholder moods | planning | `organs/eyes` | — | — |
 | 💡 | [R-205](items/programming/R-205-rework-the-disabled-expressions.md) Rework the disabled expressions | code | `organs/eyes` | — | — |
-| 📋 | [R-206](items/programming/R-206-thinking-look-and-backlight-dimming.md) Thinking look and backlight dimming | code | `organs/eyes` | R-207 | — |
+| 💡 | [R-206](items/programming/R-206-thinking-look-and-backlight-dimming.md) Thinking look | code | `organs/eyes` | R-207 | — |
 | ⛔ | [R-207](items/blocked/R-207-router-process.md) Router process | code | `nervous_system` | R-209 | — |
 | 📋 | [R-208](items/programming/R-208-brain-sends-its-mood-to-the-router.md) Brain sends its mood to the router | code | `brain` | R-207 | — |
 | 🔨 | [R-209](items/in_progress/R-209-virtual-robot.md) Virtual robot (framework + eyes) | code | `virtual_robot` | — | — |
@@ -70,6 +70,8 @@ Status: 🔨 in-progress · ⏭️ next · ⛔ blocked · 📋 planned · 💡 i
 | 📋 | [R-213](items/physical/R-213-head-power-and-usb-hub.md) Head power and USB hub | physical | `head` | R-212 | £0 |
 | 💡 | [R-214](items/programming/R-214-situational-eye-moods.md) Situational eye moods | code | `organs/eyes` | — | £0 |
 | 📋 | [R-215](items/physical/R-215-tell-the-picos-apart.md) Tell the Picos apart | both | `nervous_system` | R-213 | £0 |
+| 📋 | [R-216](items/physical/R-216-aluminium-skin.md) Aluminium skin | physical | `head` | R-212, R-302 | £0 |
+| 📋 | [R-302](items/physical/R-302-crown-design-and-print.md) Crown design and print | physical | `crown` | R-212 | £0 |
 
 ## Phase 3 · Hearing and voice
 
@@ -77,7 +79,6 @@ Status: 🔨 in-progress · ⏭️ next · ⛔ blocked · 📋 planned · 💡 i
 |---|---|---|---|---|---|
 | 💡 | [R-107](items/planning/R-107-doing-things-unprompted.md) Doing things unprompted | planning | `brain` | — | — |
 | 📋 | [R-301](items/physical/R-301-crown-hardware-pico-2-four-i2s-mics.md) Crown hardware: Pico 2 + four I2S mics | physical | `crown` | — | £0 |
-| 📋 | [R-302](items/physical/R-302-crown-design-and-print.md) Crown design and print | physical | `crown` | R-301, R-212 | £0 |
 | 📋 | [R-303](items/programming/R-303-crown-firmware-4-channel-usb-microphone.md) Crown firmware: 4-channel USB microphone | code | `crown` | R-301 | — |
 | 📋 | [R-304](items/programming/R-304-speech-to-text.md) Speech-to-text | code | `organs/ears` | — | — |
 | 📋 | [R-305](items/programming/R-305-direction-finding-in-python.md) Direction-finding in Python | code | `nervous_system` | R-303, R-207 | — |

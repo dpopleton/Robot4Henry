@@ -29,9 +29,11 @@ reliably as R-116 says; its prompt is built from the written personality
 (R-106); and a typed reply meets the text-reply time target (R-105). The
 best model this laptop can run counts: if it's not good enough, development
 carries on here while an upgrade is planned and saved for (R-902).
-**Safety needs for this phase:** what goes back into memory is checked
-before it's stored (R-109), and the conversation logs are readable for the
-weekly review (R-901) before Henry's first chat with the robot itself.
+**Safety needs for this phase:** every session's full chat is recorded
+and readable as a transcript for the weekly review (R-901) before Henry's
+first chat with the robot itself (D-029). What goes back into memory is
+checked before it's stored (R-109) before the phase counts as done, but it
+isn't a gate for that first chat.
 Henry doesn't type to Qbot (it's too much like school), so his first real
 conversations come with voice in Phase 3, and judging them by ear is part of
 Phase 3's done.
@@ -40,10 +42,16 @@ Phase 3's done.
 
 Everything that *shows* something: eyes, mouth, glowing Q, antenna light —
 plus the router that turns the brain's mood into what each part shows
-(D-008), and the head shell they mount in.
+(D-008), and the head they mount in: the shell, the crown on top and the
+aluminium skin.
 
-**Done when:** every face part is mounted in the head and reacts to a
-conversation.
+**Done when:** the eyes, the mouth and the lights (the Q, the head glow
+and the antenna) are mounted in the head and react to a conversation,
+first in the virtual robot and then on the real head (D-028); and the
+crown is printed and mounted on the top plate (R-302) and the aluminium
+skin is on the head (R-216). The crown's mics and their code stay in
+Phase 3 (R-301, R-303). Backlight
+dimming is dropped; the thinking look is an idea for later (R-206).
 
 ## Phase 3 · Hearing and voice
 
@@ -52,7 +60,9 @@ direction-finding so the eyes look at whoever's talking, the speakers and
 Qbot's voice, and waking/sleeping (D-016). Teaching mode sits here too,
 since it needs voice and screens. Speech-to-text and Qbot's voice are built
 first in the virtual robot, using the machine's own mic and speakers, so
-they don't wait for the crown or the speakers. The speakers come from a
+they don't wait for the crown or the speakers. They're brought forward
+so the whole Qbot works together, virtually and then on the real head,
+before the rest of this phase (D-028). The speakers come from a
 salvaged soundbar and are driven by a Waveshare USB sound card whose volume
 the laptop sets (D-027). Doing things unprompted (R-107) comes last in the
 phase. **Safety needs for this phase:** a software volume clamp in the
@@ -68,12 +78,12 @@ get decided by trying it.
 
 ## Phase 4 · Head finish
 
-A final tidy-up pass that makes the head one finished unit, in its thin
-aluminium skin with the crown on top. The neck has moved to the body (Phase 5):
+A final tidy-up pass that makes the head one finished unit. The crown
+and the aluminium skin are already on from Phase 2. The neck has moved to the body (Phase 5):
 it's built alongside the body's frame and sits directly on it.
 
 **Done when:** every head panel is designed and printed (bar the bottom panel,
-which is designed with the neck), the aluminium skin is on, the wiring
+which is designed with the neck), the wiring
 behind the clear panel is tidy, the back door has its hinge pin, the camera
 and its video LED are fitted (R-601), and only one USB lead and one power
 lead leave the head (R-402).

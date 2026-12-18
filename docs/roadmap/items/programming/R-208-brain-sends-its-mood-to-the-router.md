@@ -6,9 +6,9 @@ status: planned
 area: brain
 kind: code
 depends_on: [R-207]
-decisions: [D-008]
+decisions: [D-008, D-028]
 cost_gbp: null
-updated: 2026-10-12
+updated: 2026-12-18
 ---
 ## Goal
 RobotBrain gets a nervous system injected and reports mood at wake, after each turn, and at session end — plus activity (thinking/talking/asleep).
@@ -34,3 +34,4 @@ Chatting in the terminal changes the eyes' expression, so the mood follows the c
   (read from `QBOT_*_PORT`, must be `/dev/serial/by-id/...`).  Right now a bad
   value raises an error when `config.settings` is imported, so it needs softening.
   Took over "mood follows the conversation" from R-207's Done when.
+- 2026-12-18: weekly review: after R-207, done in the virtual robot first, then on the real head (D-028).

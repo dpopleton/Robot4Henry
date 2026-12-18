@@ -8,7 +8,7 @@ kind: both
 depends_on: [R-213]
 decisions: [D-009]
 cost_gbp: 0
-updated: 2026-11-20
+updated: 2026-12-18
 ---
 ## Goal
 The laptop always knows which Pico is the eyes, which is the mouth (and
@@ -43,3 +43,4 @@ any order, and the virtual robot's benches each pick their own Pico.
 
 ## Log
 - 2026-11-20: created after adding the eyes to the virtual robot (R-209): with two Picos plugged in, the bench can't tell which is which. Waiting for the USB hub (R-213).
+- 2026-12-18: Phase 2 grill: stays after the hub is wired (R-213); until then the by-id paths are enough.

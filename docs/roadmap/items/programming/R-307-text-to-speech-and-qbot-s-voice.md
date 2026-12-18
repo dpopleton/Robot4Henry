@@ -6,9 +6,9 @@ status: planned
 area: organs/voice
 kind: code
 depends_on: []
-decisions: [D-012, D-027]
+decisions: [D-012, D-027, D-028]
 cost_gbp: null
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 ## Goal
 Local text-to-speech (e.g. Piper) on the brain computer, with a voice Henry picks.
@@ -49,3 +49,4 @@ Qbot speaks its replies in Henry's chosen voice.
   something amazing today?"); the virtual voice trims each sentence and adds a 0.2 s pause. The
   real text-to-speech will need the same.
 - 2026-11-26: the head's sound card is now the Waveshare USB TO AUDIO (D-027): the laptop sets its volume, and it's addressed as `CARD=Device`.
+- 2026-12-18: weekly review: brought forward from Phase 3: built in the virtual robot after R-208, then on the head's speakers, which are now fitted (D-028).

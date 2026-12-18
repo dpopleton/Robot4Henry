@@ -6,9 +6,9 @@ status: in-progress
 area: virtual_robot
 kind: code
 depends_on: []
-decisions: [D-003, D-009, D-012, D-023]
+decisions: [D-003, D-009, D-012, D-023, D-028]
 cost_gbp: null
-updated: 2026-11-20
+updated: 2026-12-18
 ---
 ## Goal
 A virtual Qbot in a window on the dev machine. The brain and router run
@@ -39,6 +39,7 @@ conversation", and every organ after the eyes.
 - A fake direction source moves the virtual eyes smoothly through the real
   router while the brain is mid-reply (finishes R-207).
 - `python main.py` with `QBOT_EYES_PORT=virtual` shows the mood changing on screen.
+- With R-208, R-307 and R-304 in, Qbot can be talked to and answers out loud through the dev machine, with its eyes and mouth on screen (D-028).
 
 ## Open questions
 - Socket message format: the real organ wire lines tagged with the organ name, or one socket per organ?
@@ -57,3 +58,4 @@ conversation", and every organ after the eyes.
 - 2026-11-18: the mouth (R-210) is done in the virtual robot and is the only organ in it so far; the eyes are next (task above).
 - 2026-11-20: eyes moved in (`organs/eyes/virtual.py`), `simulate.py` removed. Panels now declare `SCREENS` (the eyes have two) and get a canvas driver per screen; `--only` takes several organs; benches won't share a Pico port and default to a free one. Eyes and mouth run side by side, each with its own switch. Adding a body part is now a `virtual.py` plus one `ORGANS` entry (checklist in `virtual_robot/README.md`).
 - 2026-11-20: Ongoing grill: R-207's router demo waits for the `VirtualTransport` link here (no in-window shortcut), so that link is the next code step for the virtual robot.
+- 2026-12-18: weekly review: a fully working virtual robot is the top code priority after R-106 (D-028). Dan wants to develop off the robot, so the whole chain (brain → router → eyes and mouth, voice out, mic in) works virtually before it runs on the real head.
